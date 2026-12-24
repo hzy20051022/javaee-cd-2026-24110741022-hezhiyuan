@@ -1,24 +1,35 @@
-# Compiled class file
+# Java EE 编译产物
+target/
 *.class
-
-# Log file
-*.log
-
-# BlueJ files
-*.ctxt
-
-# Mobile Tools for Java (J2ME)
-.mtj.tmp/
-
-# Package Files #
-*.jar
 *.war
-*.nar
-*.ear
-*.zip
-*.tar.gz
-*.rar
 
-# virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
-hs_err_pid*
-replay_pid*
+# IDE 配置
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.project
+.classpath
+
+# 数据库本地配置（含账号口令，禁止提交）
+src/main/resources/druid.properties
+
+# 日志与临时文件
+logs/
+*.log
+*.tmp
+*.bak
+*.bak_*
+.DS_Store
+Thumbs.db
+
+# AI 工具本地缓存
+.pylibs/
+__pycache__/
+*.pyc
+
+# 运行期上传与导出
+.uploads/
+uploads/
