@@ -1,5 +1,0 @@
-driverClassName=com.mysql.cj.jdbc.Driver
-url=jdbc:mysql://localhost:3306/lab_borrow?useUnicode=true&characterEncoding=utf8&useSSL=false&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true
-# 复制本文件为 druid.properties 后填写本机数据库账号与口令，druid.properties 不入版本库
-username=your_username
-password=your_password
