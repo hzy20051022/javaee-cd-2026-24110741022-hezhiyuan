@@ -2,7 +2,6 @@
 
 Java EE 课程设计作品。围绕「实验室设备台账 → 借用申请 → 管理员审核 → 归还确认」这条主线，实现设备与借用两类业务的全流程管理。
 
-- 题目编号：待按抽题记录填写（例：JD-2025-XX）
 - 技术栈：Java 17 + Jakarta Servlet 6.0 / JSP 3.1 / JSTL 3.0 + MySQL 8.0 + Druid 连接池 + Apache Commons DbUtils + Maven + Tomcat 11
 - 运行环境：JDK 17 及以上、Maven 3.8 及以上、MySQL 8.0、Tomcat 10.1 及以上（本机验证使用 Tomcat 11 + JDK 24）
 
