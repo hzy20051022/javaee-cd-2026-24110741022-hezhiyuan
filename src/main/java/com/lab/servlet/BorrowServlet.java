@@ -48,6 +48,13 @@ public class BorrowServlet extends HttpServlet {
 
     private void list(HttpServletRequest req, HttpServletResponse resp)
             throws ServletException, IOException {
+        // 全部借用记录仅管理员可见，学生访问回落至「我的借用」
+        HttpSession session = req.getSession(false);
+        User loginUser = session != null ? (User) session.getAttribute("loginUser") : null;
+        if (loginUser == null || loginUser.getRole() != 1) {
+            resp.sendRedirect(req.getContextPath() + "/borrow/my");
+            return;
+        }
         List<Borrow> list = borrowDAO.findAll();
         fillDetails(list);
         req.setAttribute("borrowList", list);
